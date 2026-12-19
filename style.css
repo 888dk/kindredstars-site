@@ -1,0 +1,48 @@
+/* Kindred Stars site v1. Midnight Gold. */
+:root{--night:#0b0a24;--night2:#1b1446;--card:rgba(255,255,255,.06);--line:rgba(232,199,122,.25);--gold:#e8c77a;--gold2:#f4e3b5;--lav:#c9b3f5;--ink:#f1edf9;--muted:#a9a3c4}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;min-height:100vh;color:var(--ink);font:17px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1px 1px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 72% 9%,#fff6 50%,transparent 51%),radial-gradient(1.5px 1.5px at 88% 34%,#f4e3b5aa 50%,transparent 51%),radial-gradient(1px 1px at 30% 42%,#fff5 50%,transparent 51%),radial-gradient(1px 1px at 55% 26%,#fff7 50%,transparent 51%),radial-gradient(1.5px 1.5px at 6% 60%,#c9b3f5aa 50%,transparent 51%),linear-gradient(180deg,var(--night) 0%,var(--night2) 100%) fixed}
+h1,h2,h3,.brand{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15;color:var(--gold2)}
+h1{font-size:clamp(2.3rem,7vw,3.8rem);margin:.2em 0 .35em}
+h2{font-size:1.9rem;margin:2em 0 .5em;color:var(--gold)}
+h3{font-size:1.3rem;margin:1.3em 0 .3em}
+a{color:var(--gold)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.6rem;color:var(--gold);text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:700;font-size:.95rem}
+nav a:first-child{margin-left:0}
+nav a[aria-current]{color:var(--gold)}
+.hero{padding:60px 0 40px;text-align:center}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:640px;margin:0 auto 26px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--lav)}
+.hero-mark{width:140px;height:140px;margin:0 auto 6px;display:block}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badge{display:inline-block;padding:12px 20px;border-radius:14px;border:1px solid var(--gold);color:var(--gold2);font-weight:700;font-size:.95rem}
+.badge small{display:block;font-weight:400;opacity:.8;font-size:.75rem}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin-top:0;color:var(--gold)}
+.card p{margin:.2em 0 0}
+.free{border:2px solid var(--gold)}
+.band{background:rgba(255,255,255,.04);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0;margin:40px 0}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--night);font-weight:800;margin-bottom:8px}
+.legal h2{font-size:1.6rem}
+.legal li{margin:.3em 0}
+.legal table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}
+.legal th,.legal td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.legal th{background:rgba(232,199,122,.12);color:var(--gold2)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--gold2)}
+details p,details ul,details ol{margin:.6em 0 0}
+.fill{background:#FFE08A;color:#1b1446;padding:0 4px;border-radius:4px;font-weight:700}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+footer a{color:var(--muted)}
+footer .links a{margin-right:16px}
+@media (max-width:560px){nav a{margin-left:12px}body{font-size:16px}}
