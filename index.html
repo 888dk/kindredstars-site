@@ -3,73 +3,271 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kindred Stars: two people, one sky</title>
-<meta name="description" content="Compare two people's birth charts, Chinese zodiac animals and birth cards, with separate Love and Work scores. Your first match is free. Coming soon to the App Store and Google Play.">
-<meta name="theme-color" content="#0b0a24">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<title>Kindred Stars: compatibility from your birth charts, Chinese zodiac and birth cards</title>
+<meta name="description" content="Two people, one sky. Enter two birthdays and see how you connect, with real birth charts, the full Chinese zodiac and playing-card birth cards. Your first match is free. Coming soon to the App Store and Google Play.">
+<meta name="theme-color" content="#162620">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=4">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-<!-- Kindred Stars site v2. -->
+<body class="home">
+<!-- Kindred Stars site v4 -->
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">Kindred Stars</a>
-<nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<a class="brand" href="index.html" aria-label="Kindred Stars home"><img src="logo-mark.png" alt="" width="47" height="28">Kindred Stars</a>
+<nav aria-label="Main"><a href="#how">How It Works</a><a href="#sample">Sample Reading</a><a href="#pricing">Pricing</a><a href="support.html">Support</a></nav>
 </div></header>
-<main>
-<section class="hero"><div class="wrap">
-<img class="hero-mark" src="favicon.svg" alt="">
-<div class="eyebrow">Astrology, Chinese zodiac and birth cards</div>
-<h1>How do your stars align?</h1>
-<p class="lead">Enter two birthdays and see how you fit, in love and at work. Kindred Stars reads both of you through Western astrology, the Chinese zodiac and your birth cards, all in one place.</p>
-<div class="badges"><span class="badge"><small>Coming soon to the</small>App Store</span><span class="badge"><small>Coming soon to</small>Google Play</span></div>
-<p class="note">Your first match is free. For entertainment and reflection.</p>
-</div></section>
+<main id="main">
 
-<section class="wrap">
-<h2>Everything about the two of you, one tap away</h2>
-<div class="grid">
-<div class="card"><h3>Real birth charts</h3><p>Planet positions are calculated from each person's birth date, time and place, and shown as a chart wheel for both of you.</p></div>
-<div class="card"><h3>The whole Chinese zodiac</h3><p>Your year animal and element, plus your inner and secret animals, and how your animals get along.</p></div>
-<div class="card"><h3>Cardology</h3><p>Every birthday has a playing card. Discover your birth card, such as the Three of Clubs, and what it says about your life theme.</p></div>
-<div class="card"><h3>Personality</h3><p>Who each of you is: your core self, emotional needs, first impression, animal nature and life theme.</p></div>
-<div class="card free"><h3>Love and Work, scored separately</h3><p>Two compatibility scores with the reasons behind them, so you can see how you'd be as partners and as coworkers.</p></div>
-<div class="card"><h3>Your 2027 together</h3><p>A look at how 2027, the Year of the Fire Goat, lines up for each of you and for the two of you together.</p></div>
-<div class="card"><h3>Team Chemistry</h3><p>Check a whole group of 3 to 8 people at once, for a team, a family or friends.</p></div>
-<div class="card"><h3>Share your match</h3><p>Share a card with first names, scores and signs. Birth dates and places are never included.</p></div>
+<section class="hero" aria-labelledby="hero-title"><div class="hero-slides" role="region" aria-roledescription="carousel" aria-label="Scenes of every kind of connection"><figure class="slide is-on" aria-roledescription="slide" aria-label="1 of 10: Two people"><picture><source media="(max-width:899px)" srcset="hero-01-m.jpg"><img src="hero-01.jpg" alt="Two travellers in wool cloaks under an oak tree, looking up at a starry twilight sky above the sea cliffs" width="1600" height="900" fetchpriority="high"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="2 of 10: Friends" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-02-m.jpg"><img data-src="hero-02.jpg" alt="Two friends sitting together on a heather hillside at dusk, talking under the first stars" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="3 of 10: Family" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-03-m.jpg"><img data-src="hero-03.jpg" alt="Three generations of a family sitting close together on a hillside at twilight, smiling up at the sky" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="4 of 10: Coworkers" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-04-m.jpg"><img data-src="hero-04.jpg" alt="Two coworkers planning over a map by lantern light on a stone table, standing stones behind them" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="5 of 10: Lovers" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-05-m.jpg"><img data-src="hero-05.jpg" alt="A couple sitting close on a heather hillside, smiling at each other under a twilight sky" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="6 of 10: Friends" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-06-m.jpg"><img data-src="hero-06.jpg" alt="Two friends on a hillside at night, one pointing out a star to the other" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="7 of 10: Family" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-07-m.jpg"><img data-src="hero-07.jpg" alt="A family of three sharing a quiet moment on a hillside under the evening stars" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="8 of 10: Coworkers" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-08-m.jpg"><img data-src="hero-08.jpg" alt="Two colleagues studying a map together by the light of a lantern" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="9 of 10: Friends" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-09-m.jpg"><img data-src="hero-09.jpg" alt="Two friends laughing together on a mossy rock under the night sky" width="1600" height="900"></picture></figure><figure class="slide" aria-roledescription="slide" aria-label="10 of 10: Team" aria-hidden="true"><picture><source media="(max-width:899px)" data-srcset="hero-10-m.jpg"><img data-src="hero-10.jpg" alt="A group of friends and colleagues gathered around a map and a lantern under the stars" width="1600" height="900"></picture></figure><div class="hero-controls"><button class="hero-pause" type="button" aria-label="Pause the scenes"><span class="i-pause" aria-hidden="true"></span></button><button class="dot" type="button" aria-label="Show scene 1 of 10: Two people" aria-current="true"><span></span></button><button class="dot" type="button" aria-label="Show scene 2 of 10: Friends"><span></span></button><button class="dot" type="button" aria-label="Show scene 3 of 10: Family"><span></span></button><button class="dot" type="button" aria-label="Show scene 4 of 10: Coworkers"><span></span></button><button class="dot" type="button" aria-label="Show scene 5 of 10: Lovers"><span></span></button><button class="dot" type="button" aria-label="Show scene 6 of 10: Friends"><span></span></button><button class="dot" type="button" aria-label="Show scene 7 of 10: Family"><span></span></button><button class="dot" type="button" aria-label="Show scene 8 of 10: Coworkers"><span></span></button><button class="dot" type="button" aria-label="Show scene 9 of 10: Friends"><span></span></button><button class="dot" type="button" aria-label="Show scene 10 of 10: Team"><span></span></button></div></div><div class="wrap"><div class="hero-copy">
+<p class="wordmark"><img src="wordmark-cream.png" alt="Kindred Stars" width="420" height="135"></p>
+<div class="eyebrow">Astrology, Chinese zodiac and birth cards for two</div>
+<h1 id="hero-title">Two people, one sky.</h1>
+<p class="lead">Enter two birthdays and discover how you connect. Kindred Stars reads both birth charts, the full Chinese zodiac and your playing-card birth cards side by side, then scores you for Love and Relationship, and for Work and Partnership.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#get">Explore your compatibility</a>
+<a class="btn btn-secondary" href="#sample">See a sample reading</a>
 </div>
-</section>
+<p class="small">Your first match is free. No account needed. For entertainment and reflection.</p>
+</div></div></section>
 
-<section class="band"><div class="wrap">
-<h2 style="margin-top:0">How it works</h2>
+<section class="block sec-ivory" id="how" aria-labelledby="how-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">How it works</div>
+<h2 id="how-title">Two birthdays. Three traditions. One reading.</h2>
+<p>Kindred Stars calculates everything from the birth details you enter, right on your phone.</p>
+</div>
+<div class="how-grid">
 <ol class="steps">
-<li><strong>Enter two people.</strong><br>Add each birth date and birth place. Add a birth time if you know it; if you don't, Kindred Stars tells you which parts are less precise.</li>
-<li><strong>Get your match.</strong><br>See your Love and Work scores, both charts, both zodiac animals and both birth cards.</li>
-<li><strong>Explore and share.</strong><br>Tap any section to go deeper, look ahead to 2027, or share your card.</li>
+<li><div><strong>Enter two birthdays</strong><span>Date, time and place for each person. Names are optional, and you can still go ahead if a birth time is unknown.</span></div></li>
+<li><div><strong>Charts calculated on your phone</strong><span>Real planet positions, the Chinese lunar calendar and your birth cards, worked out on your device. Birth details are not uploaded.</span></div></li>
+<li><div><strong>See your scores with reasons</strong><span>One score for Love and Relationship and one for Work and Partnership, each with the placements that drive it.</span></div></li>
+<li><div><strong>Explore every section</strong><span>Astrology, Chinese zodiac, cardology and personality are each one tap away, for both people.</span></div></li>
 </ol>
+<div>
+<div class="screens">
+<figure><img src="screen-birth-details.jpg" alt="Kindred Stars app: the Enter two birth charts screen with date, time and place for Person A and Person B" width="540" height="1095" loading="lazy"><figcaption>Enter birth details</figcaption></figure>
+<figure><img src="screen-match-score.jpg" alt="Kindred Stars app: Alex and Sam's match, a score ring showing 78 out of 100, Kindred Spirits, with Western, Chinese zodiac and card connection scores and section tiles" width="540" height="1095" loading="lazy"><figcaption>Your match</figcaption></figure>
+<figure><img src="screen-chinese-zodiac.jpg" alt="Kindred Stars app: the Chinese zodiac section for Alex, a Yin Earth Snake, with year, element, inner and secret animals" width="540" height="1095" loading="lazy"><figcaption>Chinese zodiac</figcaption></figure>
+</div>
+<p class="screens-note">Screens from the current Kindred Stars app, shown with the built-in sample pair, Alex and Sam.</p>
+</div>
+</div>
 </div></section>
 
-<section class="wrap narrow">
-<h2>Private by design</h2>
-<ul>
-<li>Charts and scores are calculated on your phone.</li>
-<li>Birth details aren't uploaded, saved or shared.</li>
-<li>No account, no ads, no tracking. Kindred Stars never asks for your location, contacts or photos.</li>
+<section class="block sec-dark" id="sample" aria-labelledby="sample-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Sample reading</div>
+<h2 id="sample-title">Meet Alex and Sam</h2>
+<p>This is the sample match built into the app, with every score calculated from their real birth details. Pick a connection to see their result.</p>
+</div>
+<fieldset class="switch">
+<legend class="vh">Choose a type of compatibility</legend>
+<input class="vh" type="radio" name="mode" id="m-love" checked>
+<input class="vh" type="radio" name="mode" id="m-work">
+<div class="picks"><label for="m-love"><img src="icon-love.png" alt="" width="24" height="24">Love &amp; Relationship</label><label for="m-work"><img src="icon-work.png" alt="" width="24" height="24">Work &amp; Partnership</label></div>
+<div class="panel match p-love">
+<div>
+<div class="score"><span class="tag">Sample</span><svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="70" fill="none" stroke="rgba(235,214,179,.14)" stroke-width="12"/><circle cx="90" cy="90" r="70" fill="none" stroke="#C49B57" stroke-width="12" stroke-linecap="round" stroke-dasharray="343.1 439.8" transform="rotate(-90 90 90)"/><text class="num" x="90" y="100" text-anchor="middle">78</text><text class="of" x="90" y="124" text-anchor="middle">out of 100</text></svg><h3>Kindred Spirits</h3><p class="tagline">A warm, easy match with real staying power.</p><div class="split"><div><b>74</b><span>Western</span></div><div><b>85</b><span>Chinese zodiac</span></div><div><b>62</b><span>Card connection</span></div></div><p class="small">The main score is 60% Western and 40% Chinese zodiac. The card connection is shown beside it.</p></div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="Alex &amp; Sam on Kindred Stars: 78, Kindred Spirits. A warm, easy match with real staying power. (A sample match.)">Share this sample</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="why">
+<div class="card"><h3>Why they click</h3><ul class="pairs"><li><b>96</b><div><strong>Alex&#x27;s Sun · Sam&#x27;s Moon: conjunction</strong>Alex&#x27;s Sun sits right on Sam&#x27;s Moon: a classic sign of feeling seen and safe.</div></li><li><b>92</b><div><strong>Rising · Rising: conjunction</strong>You meet the world the same way, and first impressions clicked instantly.</div></li><li><b>91</b><div><strong>Sam&#x27;s Sun · Alex&#x27;s Moon: trine</strong>Sam&#x27;s Sun warms Alex&#x27;s Moon, so Alex feels understood just as they are.</div></li><li><b>89</b><div><strong>Alex&#x27;s Venus · Sam&#x27;s Mars: trine</strong>Alex&#x27;s charm and Sam&#x27;s desire move in step, and attraction comes easily.</div></li></ul></div>
+<div class="card"><h3>Chinese zodiac: 85</h3><p>Snake and Monkey are Liu He &quot;secret friends&quot;, a quiet, loyal bond where each brings out the other&#x27;s best. Earth restrains Water in the controlling cycle, which takes a touch off the score.</p></div>
+<div class="card"><h3>Card connection: 62</h3><p>Seven of Diamonds and King of Clubs. Values and money for Alex, knowledge and talk for Sam: you each bring what the other lacks, so agree early on which one leads.</p></div>
+</div>
+</div>
+<div class="panel match p-work">
+<div>
+<div class="score"><span class="tag">Sample</span><svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="70" fill="none" stroke="rgba(235,214,179,.14)" stroke-width="12"/><circle cx="90" cy="90" r="70" fill="none" stroke="#C49B57" stroke-width="12" stroke-linecap="round" stroke-dasharray="303.5 439.8" transform="rotate(-90 90 90)"/><text class="num" x="90" y="100" text-anchor="middle">69</text><text class="of" x="90" y="124" text-anchor="middle">out of 100</text></svg><h3>Steady Builders</h3><p class="tagline">No fireworks needed: you get there by turning up and dividing the work.</p><div class="split"><div><b>58</b><span>Western</span></div><div><b>85</b><span>Chinese zodiac</span></div><div><b>62</b><span>Card connection</span></div></div><p class="small">The main score is 60% Western and 40% Chinese zodiac. The card connection is shown beside it.</p></div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="Alex &amp; Sam on Kindred Stars: 69 for work, Steady Builders. (A sample match.)">Share this sample</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="why">
+<div class="card"><h3>Roles that fit: Strategist + Intuitive</h3><ul class="pairs"><li><b>A</b><div><strong>Alex: Strategist</strong>Strategist with a Closer&#x27;s drive: connects ideas, people and the bigger picture, and pushes things over the line. Snake strength: quiet strategy and good judgement.</div></li><li><b>S</b><div><strong>Sam: Intuitive</strong>Intuitive with a Builder&#x27;s drive: reads the room, the client and the timing, and works steadily until it ships. Monkey strength: inventive problem-solving.</div></li></ul><p style="margin-top:12px">Watch for effort that misses the brief: turn big aims into specific asks.</p></div>
+<div class="card"><h3>Why they work well</h3><ul class="pairs"><li><b>92</b><div><strong>Rising · Rising: conjunction</strong>You present the same way, so clients and colleagues see one united front.</div></li><li><b>91</b><div><strong>Sam&#x27;s Mars · Alex&#x27;s Saturn: trine</strong>Sam supplies the push and Alex the patience: together you ship.</div></li></ul></div>
+<div class="card"><h3>Chinese zodiac: 85</h3><p>Snake and Monkey are Liu He trusted allies: each quietly covers the other&#x27;s weak spot, which is gold in a partnership. Earth keeps Water in check in the controlling cycle: handy for quality control, tiring if overused.</p></div>
+</div>
+</div>
+</fieldset>
+<p class="who" style="margin-top:24px">Alex was born on January 20, 1990 at 8:30 AM in Salt Lake City, and Sam on July 15, 1992 at 7:45 PM in Bangkok. Shared sample cards show names and scores only, never birth details.</p>
+</div></section>
+
+<section class="block sec-navy" id="explore" aria-labelledby="explore-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Explore the reading</div>
+<h2 id="explore-title">Everything behind the score</h2>
+<p>Each person gets a full reading in four parts. Pick a part to see Alex and Sam side by side.</p>
+</div>
+<fieldset class="switch">
+<legend class="vh">Choose a part of the sample reading</legend>
+<input class="vh" type="radio" name="part" id="x-astro" checked>
+<input class="vh" type="radio" name="part" id="x-zodiac">
+<input class="vh" type="radio" name="part" id="x-person">
+<input class="vh" type="radio" name="part" id="x-cards">
+<div class="picks"><label for="x-astro"><img src="icon-astrology.png" alt="" width="24" height="24">Astrology</label><label for="x-zodiac"><img src="icon-zodiac.png" alt="" width="24" height="24">Chinese Zodiac</label><label for="x-person"><img src="icon-personality.png" alt="" width="24" height="24">Personality</label><label for="x-cards"><img src="icon-cards.png" alt="" width="24" height="24">Cardology</label></div>
+<div class="panel duo p-astro"><article class="person"><div class="label">Alex</div><div class="ph"><img src="sign-aquarius.png" alt="" width="56" height="56"><h3>Aquarius Sun, Scorpio Moon</h3></div><svg class="wheel" viewBox="0 0 280 280" role="img" aria-labelledby="w-Alex"><title id="w-Alex">Alex&#x27;s chart wheel: Sun in Aquarius, Moon in Scorpio, Mercury in Capricorn, Venus in Capricorn, Mars in Sagittarius, Jupiter in Cancer, Saturn in Capricorn, Rising Aquarius</title><circle cx="140.0" cy="140.0" r="136.0" fill="#18283F" stroke="rgba(196,155,87,.55)"/><circle cx="140.0" cy="140.0" r="108.0" fill="none" stroke="rgba(196,155,87,.55)"/><circle cx="140.0" cy="140.0" r="60.0" fill="none" stroke="rgba(235,214,179,.12)"/><line x1="48.0" y1="240.1" x2="66.9" y2="219.5" stroke="rgba(196,155,87,.55)"/><text x="83.5" y="254.1" fill="#C49B57" font-size="16" text-anchor="middle">♈︎</text><line x1="110.4" y1="272.7" x2="116.5" y2="245.4" stroke="rgba(196,155,87,.55)"/><text x="145.1" y="267.9" fill="#C49B57" font-size="16" text-anchor="middle">♉︎</text><line x1="180.7" y1="269.8" x2="172.3" y2="243.0" stroke="rgba(196,155,87,.55)"/><text x="205.4" y="249.0" fill="#C49B57" font-size="16" text-anchor="middle">♊︎</text><line x1="240.1" y1="232.0" x2="219.5" y2="213.1" stroke="rgba(196,155,87,.55)"/><text x="248.1" y="202.5" fill="#C49B57" font-size="16" text-anchor="middle">♋︎</text><line x1="272.7" y1="169.6" x2="245.4" y2="163.5" stroke="rgba(196,155,87,.55)"/><text x="261.9" y="140.9" fill="#C49B57" font-size="16" text-anchor="middle">♌︎</text><line x1="269.8" y1="99.3" x2="243.0" y2="107.7" stroke="rgba(196,155,87,.55)"/><text x="243.0" y="80.6" fill="#C49B57" font-size="16" text-anchor="middle">♍︎</text><line x1="232.0" y1="39.9" x2="213.1" y2="60.5" stroke="rgba(196,155,87,.55)"/><text x="196.5" y="37.9" fill="#C49B57" font-size="16" text-anchor="middle">♎︎</text><line x1="169.6" y1="7.3" x2="163.5" y2="34.6" stroke="rgba(196,155,87,.55)"/><text x="134.9" y="24.1" fill="#C49B57" font-size="16" text-anchor="middle">♏︎</text><line x1="99.3" y1="10.2" x2="107.7" y2="37.0" stroke="rgba(196,155,87,.55)"/><text x="74.6" y="43.0" fill="#C49B57" font-size="16" text-anchor="middle">♐︎</text><line x1="39.9" y1="48.0" x2="60.5" y2="66.9" stroke="rgba(196,155,87,.55)"/><text x="31.9" y="89.5" fill="#C49B57" font-size="16" text-anchor="middle">♑︎</text><line x1="7.3" y1="110.4" x2="34.6" y2="116.5" stroke="rgba(196,155,87,.55)"/><text x="18.1" y="151.1" fill="#C49B57" font-size="16" text-anchor="middle">♒︎</text><line x1="10.2" y1="180.7" x2="37.0" y2="172.3" stroke="rgba(196,155,87,.55)"/><text x="37.0" y="211.4" fill="#C49B57" font-size="16" text-anchor="middle">♓︎</text><line x1="32.0" y1="140.0" x2="248.0" y2="140.0" stroke="#D7B4D4" stroke-dasharray="4 4"/><line x1="223.0" y1="209.1" x2="218.4" y2="205.3" stroke="#E8C77A" stroke-width="2"/><text x="203.0" y="198.5" fill="#EBD6B3" font-size="17" text-anchor="middle">♃︎</text><line x1="127.2" y1="32.8" x2="127.9" y2="38.7" stroke="#E8C77A" stroke-width="2"/><text x="130.2" y="64.6" fill="#EBD6B3" font-size="17" text-anchor="middle">☽︎</text><line x1="69.2" y1="58.5" x2="73.1" y2="63.0" stroke="#E8C77A" stroke-width="2"/><text x="86.2" y="84.1" fill="#EBD6B3" font-size="17" text-anchor="middle">♂︎</text><line x1="49.3" y1="81.4" x2="54.3" y2="84.6" stroke="#E8C77A" stroke-width="2"/><text x="71.1" y="101.5" fill="#EBD6B3" font-size="17" text-anchor="middle">☿︎</text><line x1="41.9" y1="94.9" x2="47.3" y2="97.4" stroke="#E8C77A" stroke-width="2"/><text x="65.5" y="111.8" fill="#EBD6B3" font-size="17" text-anchor="middle">♄︎</text><line x1="35.7" y1="112.0" x2="41.5" y2="113.5" stroke="#E8C77A" stroke-width="2"/><text x="60.8" y="124.7" fill="#EBD6B3" font-size="17" text-anchor="middle">♀︎</text><line x1="34.5" y1="117.1" x2="40.3" y2="118.3" stroke="#E8C77A" stroke-width="2"/><text x="77.5" y="132.4" fill="#EBD6B3" font-size="17" text-anchor="middle">☉︎</text><text x="6" y="134.0" fill="#D7B4D4" font-size="11" font-family="Manrope,sans-serif">ASC</text></svg><ul class="place"><li><b>Sun</b> Aquarius 0°19′</li><li><b>Moon</b> Scorpio 19°25′</li><li><b>Rising</b> Aquarius 12°35′</li><li><b>Venus</b> Capricorn 27°33′</li><li><b>Mars</b> Sagittarius 23°35′</li><li><b>Mercury</b> Capricorn 9°43′</li></ul><h4>Core self: Aquarius Sun</h4><p>You think a few years ahead of the room and you are fine standing a little apart from it. Friendship, ideas and the freedom to be exactly as odd as you are matter enormously. You care about people in the plural, and you show love by taking someone&#x27;s mind seriously.</p></article><article class="person"><div class="label">Sam</div><div class="ph"><img src="sign-cancer.png" alt="" width="56" height="56"><h3>Cancer Sun, Aquarius Moon</h3></div><svg class="wheel" viewBox="0 0 280 280" role="img" aria-labelledby="w-Sam"><title id="w-Sam">Sam&#x27;s chart wheel: Sun in Cancer, Moon in Aquarius, Mercury in Leo, Venus in Leo, Mars in Taurus, Jupiter in Virgo, Saturn in Aquarius, Rising Aquarius</title><circle cx="140.0" cy="140.0" r="136.0" fill="#18283F" stroke="rgba(196,155,87,.55)"/><circle cx="140.0" cy="140.0" r="108.0" fill="none" stroke="rgba(196,155,87,.55)"/><circle cx="140.0" cy="140.0" r="60.0" fill="none" stroke="rgba(235,214,179,.12)"/><line x1="55.6" y1="246.7" x2="73.0" y2="224.7" stroke="rgba(196,155,87,.55)"/><text x="91.7" y="258.0" fill="#C49B57" font-size="16" text-anchor="middle">♈︎</text><line x1="120.3" y1="274.6" x2="124.3" y2="246.9" stroke="rgba(196,155,87,.55)"/><text x="154.1" y="267.2" fill="#C49B57" font-size="16" text-anchor="middle">♉︎</text><line x1="190.2" y1="266.4" x2="179.9" y2="240.4" stroke="rgba(196,155,87,.55)"/><text x="212.8" y="243.9" fill="#C49B57" font-size="16" text-anchor="middle">♊︎</text><line x1="246.7" y1="224.4" x2="224.7" y2="207.0" stroke="rgba(196,155,87,.55)"/><text x="252.0" y="194.3" fill="#C49B57" font-size="16" text-anchor="middle">♋︎</text><line x1="274.6" y1="159.7" x2="246.9" y2="155.7" stroke="rgba(196,155,87,.55)"/><text x="261.2" y="131.9" fill="#C49B57" font-size="16" text-anchor="middle">♌︎</text><line x1="266.4" y1="89.8" x2="240.4" y2="100.1" stroke="rgba(196,155,87,.55)"/><text x="237.9" y="73.2" fill="#C49B57" font-size="16" text-anchor="middle">♍︎</text><line x1="224.4" y1="33.3" x2="207.0" y2="55.3" stroke="rgba(196,155,87,.55)"/><text x="188.3" y="34.0" fill="#C49B57" font-size="16" text-anchor="middle">♎︎</text><line x1="159.7" y1="5.4" x2="155.7" y2="33.1" stroke="rgba(196,155,87,.55)"/><text x="125.9" y="24.8" fill="#C49B57" font-size="16" text-anchor="middle">♏︎</text><line x1="89.8" y1="13.6" x2="100.1" y2="39.6" stroke="rgba(196,155,87,.55)"/><text x="67.2" y="48.1" fill="#C49B57" font-size="16" text-anchor="middle">♐︎</text><line x1="33.3" y1="55.6" x2="55.3" y2="73.0" stroke="rgba(196,155,87,.55)"/><text x="28.0" y="97.7" fill="#C49B57" font-size="16" text-anchor="middle">♑︎</text><line x1="5.4" y1="120.3" x2="33.1" y2="124.3" stroke="rgba(196,155,87,.55)"/><text x="18.8" y="160.1" fill="#C49B57" font-size="16" text-anchor="middle">♒︎</text><line x1="13.6" y1="190.2" x2="39.6" y2="179.9" stroke="rgba(196,155,87,.55)"/><text x="42.1" y="218.8" fill="#C49B57" font-size="16" text-anchor="middle">♓︎</text><line x1="32.0" y1="140.0" x2="248.0" y2="140.0" stroke="#D7B4D4" stroke-dasharray="4 4"/><line x1="165.9" y1="244.8" x2="164.5" y2="239.0" stroke="#E8C77A" stroke-width="2"/><text x="159.7" y="225.6" fill="#EBD6B3" font-size="17" text-anchor="middle">♂︎</text><line x1="244.3" y1="168.1" x2="238.5" y2="166.5" stroke="#E8C77A" stroke-width="2"/><text x="219.2" y="167.3" fill="#EBD6B3" font-size="17" text-anchor="middle">☉︎</text><line x1="247.3" y1="151.9" x2="241.4" y2="151.2" stroke="#E8C77A" stroke-width="2"/><text x="221.5" y="155.0" fill="#EBD6B3" font-size="17" text-anchor="middle">♀︎</text><line x1="246.9" y1="124.4" x2="240.9" y2="125.2" stroke="#E8C77A" stroke-width="2"/><text x="221.1" y="134.1" fill="#EBD6B3" font-size="17" text-anchor="middle">☿︎</text><line x1="229.8" y1="80.0" x2="224.8" y2="83.3" stroke="#E8C77A" stroke-width="2"/><text x="208.2" y="100.4" fill="#EBD6B3" font-size="17" text-anchor="middle">♃︎</text><line x1="32.8" y1="126.8" x2="38.8" y2="127.6" stroke="#E8C77A" stroke-width="2"/><text x="58.6" y="136.0" fill="#EBD6B3" font-size="17" text-anchor="middle">☽︎</text><line x1="33.2" y1="155.8" x2="39.1" y2="155.0" stroke="#E8C77A" stroke-width="2"/><text x="58.9" y="158.0" fill="#EBD6B3" font-size="17" text-anchor="middle">♄︎</text><text x="6" y="134.0" fill="#D7B4D4" font-size="11" font-family="Manrope,sans-serif">ASC</text></svg><ul class="place"><li><b>Sun</b> Cancer 23°16′</li><li><b>Moon</b> Aquarius 1°21′</li><li><b>Rising</b> Aquarius 8°20′</li><li><b>Venus</b> Leo 2°02′</li><li><b>Mars</b> Taurus 22°13′</li><li><b>Mercury</b> Leo 16°40′</li></ul><h4>Core self: Cancer Sun</h4><p>You lead with care, and you remember everything: the birthday, the offhand comment, the way someone takes their coffee. Home is something you carry with you and offer to the people you choose. Your softness sits on top of a very tough shell.</p></article><p class="pair-line"><strong>Together:</strong> Alex&#x27;s Sun sits right on Sam&#x27;s Moon: a classic sign of feeling seen and safe. Both have Aquarius Rising, so they meet the world the same way.</p></div>
+<div class="panel duo p-zodiac"><article class="person"><div class="label">Alex</div><img class="animal" src="animal-snake.png" alt="Gold medallion of the Snake" width="160" height="160" loading="lazy"><h3>Yin Earth Snake</h3><p class="small">Lunar year 1989. Born before that year's Lunar New Year, so the animal is the Snake of 1989, not the Horse many quick charts give for 1990.</p><h4>Year animal: how the world sees you</h4><p>The Snake is wise, private and elegant. You think before you move, trust your intuition and see through pretence quickly. You keep your own counsel, and the few people you choose get your full, loyal attention.</p><h4>Element: Earth</h4><p>Earth adds steadiness and practicality: you are the grounded one, patient, realistic and reliable.</p><h4>Inner animal (birth month): Ox</h4><p>In love and in private, steady and loyal, slow to open up and then all in.</p><h4>Secret animal (birth hour): Dragon</h4><p>The self few people see: bigger ambitions than you show, and a lot of fire behind them.</p></article><article class="person"><div class="label">Sam</div><img class="animal" src="animal-monkey.png" alt="Gold medallion of the Monkey" width="160" height="160" loading="lazy"><h3>Yang Water Monkey</h3><p class="small">Lunar year 1992.</p><h4>Year animal: how the world sees you</h4><p>The Monkey is clever, playful and inventive. You solve problems by turning them upside down, you learn fast, and you get bored just as fast. Your humour disarms people, and your mind rarely rests.</p><h4>Element: Water</h4><p>Water adds intuition and flexibility: you read people well, adapt quickly and persuade quietly.</p><h4>Inner animal (birth month): Goat</h4><p>In love and in private, gentle and creative, needing calm and beauty around you.</p><h4>Secret animal (birth hour): Dog</h4><p>The self few people see: fiercely loyal and protective, with a strong sense of right.</p></article><p class="pair-line"><strong>Together:</strong> the Snake and the Monkey are Liu He, secret friends: a quiet, loyal bond. Their inner animals, the Ox and the Goat, are opposites, so in private they need a little more patience with each other.</p></div>
+<div class="panel duo p-person"><article class="person"><div class="label">Alex</div><h3>Alex's personality</h3><h4>Emotional needs: Scorpio Moon</h4><p>You feel everything at full depth and show perhaps a tenth of it. Trust is not casual for you: you need honesty, privacy and someone who does not flinch at intensity. Once you let someone in, you never forget it.</p><h4>First impression: Aquarius Rising</h4><p>You come across as friendly and a bit unconventional, interested in everyone and attached to no one&#x27;s opinion. People remember you as the original in the room.</p><h4>Animal nature: Earth Snake</h4><p>The Snake is wise, private and elegant.</p><h4>In private: Ox inner animal</h4><p>You are steady and loyal, slow to open up and then all in.</p></article><article class="person"><div class="label">Sam</div><h3>Sam's personality</h3><h4>Emotional needs: Aquarius Moon</h4><p>You step back from feelings to understand them, which can look cool from the outside. You need independence and friends who accept your quirks. You feel closest to people who give you room and still stay.</p><h4>First impression: Aquarius Rising</h4><p>You come across as friendly and a bit unconventional, interested in everyone and attached to no one&#x27;s opinion. People remember you as the original in the room.</p><h4>Animal nature: Water Monkey</h4><p>The Monkey is clever, playful and inventive.</p><h4>In private: Goat inner animal</h4><p>You are gentle and creative, needing calm and beauty around you.</p></article></div>
+<div class="panel duo p-cards"><article class="person"><div class="label">Alex</div><div class="bcard"><div class="pcard" role="img" aria-label="Seven of Diamonds"><span class="c">7♦︎</span><img src="suit-diamonds.png" alt="" width="48" height="48"><span class="c c2">7♦︎</span></div><div><h3>Seven of Diamonds</h3><p>Theme: values and money</p></div></div><h4>Life theme</h4><p>Sevens learn by letting go. Life tests your trust, and you do best when you stop gripping and trust that enough is coming. Diamonds people weigh what things are worth, in money and in meaning, and they are good at turning ideas into value.</p></article><article class="person"><div class="label">Sam</div><div class="bcard"><img class="cardimg" src="card-kc.jpg" alt="The King of Clubs birth card: a bearded king in a green cloak with a gold circlet" width="240" height="360" loading="lazy"><div><h3>King of Clubs</h3><p>Theme: knowledge and talk</p></div></div><h4>Life theme</h4><p>Kings lead. You carry natural authority in your area, and people look to you when a decision has to be made. Clubs people live in the mind: curious, quick and happiest when they are learning, talking or teaching.</p></article><p class="pair-line"><strong>Card connection: 62, different suits, different strengths.</strong> Values and money for Alex, knowledge and talk for Sam: you each bring what the other lacks, so agree early on which one leads. Cardology uses an ordinary deck of playing cards. It is not tarot.</p></div>
+</fieldset>
+</div></section>
+
+<section class="block sec-dark" id="sections" aria-labelledby="tiles-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Reading sections</div>
+<h2 id="tiles-title">Every part of your reading, one tap away</h2>
+<p>In the app, each section is one tap from your match. Tap one here for a taste from the sample.</p>
+</div>
+<div class="tiles">
+<button class="tile t-personality" type="button" popovertarget="taste-personality" aria-haspopup="dialog"><span><img class="medal" src="medal-personality.jpg" alt="" width="72" height="72"><span><span class="lbl">Personality</span><small>Sun, Moon, Rising, animal nature and life theme, in plain words</small></span></span></button><button class="tile t-astrology" type="button" popovertarget="taste-astrology" aria-haspopup="dialog"><span><img class="medal" src="medal-astrology.jpg" alt="" width="72" height="72"><span><span class="lbl">Astrology</span><small>Real chart wheels from date, time and place</small></span></span></button><button class="tile t-zodiac" type="button" popovertarget="taste-zodiac" aria-haspopup="dialog"><span><img class="medal" src="medal-zodiac.jpg" alt="" width="72" height="72"><span><span class="lbl">Chinese Zodiac</span><small>Year, inner and secret animals, with element and Yin or Yang</small></span></span></button><button class="tile t-cardology" type="button" popovertarget="taste-cardology" aria-haspopup="dialog"><span><img class="medal" src="medal-cardology.jpg" alt="" width="72" height="72"><span><span class="lbl">Cardology</span><small>Your playing-card birth card and what it says</small></span></span></button><button class="tile t-love" type="button" popovertarget="taste-love" aria-haspopup="dialog"><span><img class="medal" src="medal-compatibility.jpg" alt="" width="72" height="72"><span><span class="lbl">Love & Relationship</span><small>A score with reasons for partners, and for anyone close</small></span></span></button><button class="tile t-work" type="button" popovertarget="taste-work" aria-haspopup="dialog"><span><img class="medal" src="medal-coworkers.jpg" alt="" width="72" height="72"><span><span class="lbl">Work & Partnership</span><small>How you plan, decide and get things done together</small></span></span></button>
+<button class="tile t-year wide" type="button" popovertarget="taste-year" aria-haspopup="dialog"><span><span><span class="lbl">Your year ahead</span><small>See how 2027, the Year of the Fire Goat, treats each of you and the two of you together</small></span></span></button>
+</div>
+<div class="taste" id="taste-personality" popover role="dialog" aria-labelledby="taste-personality-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-personality-title">Personality</h3>
+<p>Alex is an Aquarius Sun with a Scorpio Moon: You feel everything at full depth and show perhaps a tenth of it. Sam&#x27;s Cancer Sun means you lead with care, and you remember everything: the birthday, the offhand comment, the way someone takes their coffee.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-personality" popovertargetaction="hide">Close</button></div>
+</div><div class="taste" id="taste-astrology" popover role="dialog" aria-labelledby="taste-astrology-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-astrology-title">Astrology</h3>
+<p>Alex&#x27;s Sun sits at 0°19′ Aquarius, and Sam&#x27;s Moon at 1°21′ Aquarius, almost exactly the same spot. Alex&#x27;s Sun sits right on Sam&#x27;s Moon: a classic sign of feeling seen and safe.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-astrology" popovertargetaction="hide">Close</button></div>
+</div><div class="taste" id="taste-zodiac" popover role="dialog" aria-labelledby="taste-zodiac-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-zodiac-title">Chinese Zodiac</h3>
+<p>Alex is a Yin Earth Snake and Sam a Yang Water Monkey. Snake and Monkey are Liu He &quot;secret friends&quot;, a quiet, loyal bond where each brings out the other&#x27;s best. Earth restrains Water in the controlling cycle, which takes a touch off the score.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-zodiac" popovertargetaction="hide">Close</button></div>
+</div><div class="taste" id="taste-cardology" popover role="dialog" aria-labelledby="taste-cardology-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-cardology-title">Cardology</h3>
+<p>Alex&#x27;s birth card is the Seven of Diamonds and Sam&#x27;s the King of Clubs. Values and money for Alex, knowledge and talk for Sam: you each bring what the other lacks, so agree early on which one leads. Cardology uses an ordinary deck of playing cards. It is not tarot.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-cardology" popovertargetaction="hide">Close</button></div>
+</div><div class="taste" id="taste-love" popover role="dialog" aria-labelledby="taste-love-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-love-title">Love & Relationship</h3>
+<p>Love and Relationship: 78, Kindred Spirits. Alex&#x27;s charm and Sam&#x27;s desire move in step, and attraction comes easily.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-love" popovertargetaction="hide">Close</button></div>
+</div><div class="taste" id="taste-work" popover role="dialog" aria-labelledby="taste-work-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-work-title">Work & Partnership</h3>
+<p>Work and Partnership: 69, Steady Builders. Alex reads as the Strategist and Sam as the Intuitive. Sam supplies the push and Alex the patience: together you ship.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-work" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-year" popover role="dialog" aria-labelledby="taste-year-title">
+<p class="tag">From the sample match</p>
+<h3 id="taste-year-title">Your year ahead</h3>
+<p>In 2027, the Year of the Fire Goat, Alex&#x27;s Snake and Sam&#x27;s Monkey are both on neutral terms with the Goat, a steady year to build at an easy pace; together, one of you can steady the other when the pace changes.</p>
+<p class="small">For entertainment and reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Explore your compatibility</a><button class="btn btn-secondary" type="button" popovertarget="taste-year" popovertargetaction="hide">Close</button></div>
+</div>
+</div></section>
+
+<section class="block sec-ivory" id="features" aria-labelledby="feat-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">For every kind of connection</div>
+<h2 id="feat-title">Discover how you connect.</h2>
+<p>Kindred Stars is for every kind of connection, not only romance. Every match gives you both a Love and Relationship reading and a Work and Partnership reading, so you can look at whatever fits the two of you. Kindred Stars never guesses your connection from names, ages or appearance.</p>
+</div>
+<ul class="connect">
+<li><img class="medal" src="medal-lovers.jpg" alt="" width="64" height="64"><img src="connect-love.jpg" alt="Two people in cloaks sitting close under an oak tree, looking at the stars" width="480" height="480" loading="lazy"><h3>Lovers</h3><p>Emotional connection, communication and shared values.</p></li>
+<li><img class="medal" src="medal-friends.jpg" alt="" width="64" height="64"><img src="connect-friendship.jpg" alt="Two friends sitting on a mossy rock on a hillside, laughing under the night sky" width="480" height="480" loading="lazy"><h3>Friends</h3><p>Social rhythm, shared interests and mutual support.</p></li>
+<li><img class="medal" src="medal-family.jpg" alt="" width="64" height="64"><img src="connect-family.jpg" alt="Three family members of different generations sitting together on a hillside at dusk" width="480" height="480" loading="lazy"><h3>Family</h3><p>Understanding, different perspectives, communication and boundaries.</p></li>
+<li><img class="medal" src="medal-coworkers.jpg" alt="" width="64" height="64"><img src="connect-work.jpg" alt="Two coworkers studying a map by lantern light on a stone table" width="480" height="480" loading="lazy"><h3>Coworkers</h3><p>Collaboration, communication, planning and problem-solving.</p></li>
 </ul>
-<p>Read the full <a href="privacy.html">privacy policy</a>.</p>
+<div class="features">
+<article class="feature"><div class="art" style="background-image:url('feature-match.jpg')" role="img" aria-label="Two men in cloaks on a hillside at night, one pointing out a star to the other"></div><div class="body">
+<h3>Two-person match</h3>
+<p class="small">Compare any two people.</p>
+<ul><li>Love and Relationship, and Work and Partnership scores, each with reasons</li><li>Full readings for both people: astrology, Chinese zodiac, cardology and personality</li><li>A share card with names and scores only, never birth details</li></ul>
+<p class="price-line">Your first match is free</p>
+</div></article>
+<article class="feature"><div class="art" style="background-image:url('feature-team.jpg')" role="img" aria-label="A group of five friends and colleagues gathered around a map and lantern under the stars"></div><div class="body">
+<h3>Team Chemistry</h3>
+<p class="small">See a whole group at once.</p>
+<ul><li>Up to 8 people, for a team, a family or a group of friends</li><li>Who pairs up most easily, and where to take a little more care</li><li>Conversation starters for people who choose to look together, never a tool for hiring, reviews, pay or assignments</li></ul>
+<p class="price-line">Premium option, coming soon</p>
+</div></article>
+</div>
+</div></section>
 
-<h2>Plans</h2>
-<p>Your first match is free, and the app tells you before a match would cost anything. After that you can unlock a single match, buy a 5-match pack, get a Team Chemistry report, or choose Kindred Stars Pro, monthly or yearly. Prices are shown in your local currency in the app before you buy, and purchases are handled by the App Store or Google Play.</p>
+<section class="block sec-navy" id="pricing" aria-labelledby="pricing-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Pricing</div>
+<h2 id="pricing-title">Free first. More is on the way.</h2>
+<p>Your first match is free, with the full reading for both people. Premium options are coming soon.</p>
+</div>
+<div class="plans">
+<div class="plan featured"><h3>Your first match</h3><div class="price">Free</div><div class="per">No account, no card</div><ul><li>Love and Relationship, and Work and Partnership scores with reasons</li><li>Birth charts for both people</li><li>Chinese zodiac year, inner and secret animals</li><li>Birth cards and personality readings</li><li>A look at the year ahead</li></ul></div>
+<div class="plan"><h3>Premium options</h3><div class="price">Coming soon</div><div class="per">Optional, for when you want more</div><ul><li>More matches, for everyone you want to compare</li><li>Extra Love and Work details, such as how you make up after a disagreement and your best months together</li><li>The Team Chemistry report for up to 8 people</li><li>The year ahead, month by month</li></ul></div>
+</div>
+<p class="terms-note">Prices will be shown in the app in your local currency before you buy, and purchases will be made through the App Store or Google Play. The app always tells you before a match would cost anything. See <a href="terms.html">Terms of use</a>.</p>
+</div></section>
 
-<h2>For entertainment</h2>
-<p>Kindred Stars is for entertainment and reflection. Its readings and scores are not facts or predictions, and nothing in the app is advice about health, money, legal matters or major life decisions.</p>
-<p>Questions? Visit <a href="support.html">Support</a>.</p>
-</section>
+<section class="block sec-ivory" id="privacy" aria-labelledby="privacy-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Privacy</div>
+<h2 id="privacy-title">Private by design</h2>
+</div>
+<div class="grid">
+<div class="card"><h3>Calculated on your phone</h3><p>Charts, scores and readings are worked out on your device. Birth details are not uploaded, saved or shared by us.</p></div>
+<div class="card"><h3>Only the place name leaves</h3><p>When you search for a birth place, only the text you type is sent to a place-search service to find the city.</p></div>
+<div class="card"><h3>No account, no ads</h3><p>No sign-up, no ads and no tracking across other apps or websites. Share cards never include birth details.</p></div>
+</div>
+<p style="margin-top:24px">Read the full <a href="privacy.html">privacy policy</a>.</p>
+<div class="faq" id="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What is Kindred Stars?</summary><p>Kindred Stars shows how two people connect, using real birth charts, the full Chinese zodiac and playing-card birth cards side by side. You get two scores with reasons, one for Love and Relationship and one for Work and Partnership, plus a reading for each person.</p></details><details><summary>What do I need to enter?</summary><p>A birth date, birth time and birth place for each person. Names are optional. The chart maths needs the place to find the right time zone, including historical daylight saving.</p></details><details><summary>What if I don't know a birth time?</summary><p>You can still get a match. Tick "I don't know the birth time" and Kindred Stars works from the date and place. The Rising sign and the secret animal need a birth time, so those are left out, and the Moon may be shown as approximate.</p></details><details><summary>Is my first match really free?</summary><p>Yes. Your first match is free, with the full reading for both people. No account, card or sign-up is needed, and the app tells you before anything would cost money.</p></details><details><summary>What is in a reading?</summary><p>Each person gets their Sun, Moon, Rising and planets on a real chart wheel, their Chinese zodiac year, inner and secret animals with element and Yin or Yang, their playing-card birth card, and a plain-words personality summary. The pair gets two compatibility scores, the reasons behind them and a look at the year ahead.</p></details><details><summary>What is cardology?</summary><p>Cardology gives every birthday one card from an ordinary 52-card deck, called your birth card. The suit and number describe themes such as love, knowledge, values or work. It uses playing cards, not tarot.</p></details><details><summary>Why might my Chinese zodiac animal differ from other charts?</summary><p>The Chinese zodiac year starts at Lunar New Year, in late January or February, not on January 1. If you were born before that year's Lunar New Year, you belong to the year before. Kindred Stars checks the actual date, so it gets this right where many quick charts don't.</p></details><details><summary>Is Kindred Stars only for couples?</summary><p>No. It works for partners, friends, family and coworkers. Work and Partnership readings are conversation starters for people who choose to look together. They are not for hiring, reviews, pay or any other decision about someone.</p></details><details><summary>Are my birth details private?</summary><p>Yes. Charts, scores and readings are calculated on your phone. Names, birth dates, times and places are not uploaded, saved or shared by us. When you search for a birth place, only the place name you type is sent to a place-search service to find the city. Read the <a href="privacy.html">privacy policy</a> for details.</p></details><details><summary>How accurate are the scores?</summary><p>The planet positions are calculated precisely from astronomical data, and the Chinese calendar is checked against the real lunar dates. What those positions mean comes from astrology, the Chinese zodiac and cardology traditions, so treat the scores and readings as entertainment and reflection, not facts or predictions.</p></details><details><summary>How much does Kindred Stars cost?</summary><p>Your first match is free. Premium options, such as more matches, extra Love and Work details and the Team Chemistry report, are coming soon. Prices will be shown in the app before you buy anything.</p></details>
+</div>
+</div></section>
+
+<section class="block launch" id="get" aria-labelledby="get-title"><div class="wrap">
+<h2 id="get-title">Your first match is almost here</h2>
+<p>Kindred Stars is coming soon to the App Store and Google Play. Your first match will be free from day one.</p>
+<div class="badges"><span class="badge"><small>Coming soon to the</small>App Store</span><span class="badge"><small>Coming soon to</small>Google Play</span></div>
+<div class="actions"><a class="btn btn-secondary" href="#sample">Explore the sample reading</a></div>
+<p class="small">Kindred Stars is for entertainment and reflection, drawing on Western astrology, the Chinese zodiac and cardology. Readings and scores are not facts or predictions, and nothing in the app is medical, psychological, legal, financial or hiring advice.</p>
+</div></section>
 </main>
 <footer><div class="wrap">
-<p class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="support.html#delete">Your data</a></p>
+<p class="fwm"><img src="wordmark-cream.png" alt="Kindred Stars" width="200" height="64"></p>
+<p class="links"><a href="index.html#how">How It Works</a><a href="index.html#sample">Sample Reading</a><a href="index.html#pricing">Pricing</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html#delete">Your data</a></p>
 <p>Kindred Stars is for entertainment and reflection. Readings and scores are not facts, predictions or advice of any kind.</p>
 <p>&copy; 2026 Clayton Wilcox International LLC. Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
 <p>Sister app: <a href="https://palmbond.app">Palmbond</a>, palm reading from your own photos.</p>
 </div></footer>
+<script>
+/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds. Change 6000 to 2000 for 2 seconds. */
+(function(){var INTERVAL=6000;
+var box=document.querySelector(".hero-slides");if(!box)return;var hero=box.closest(".hero");
+var slides=[].slice.call(box.querySelectorAll(".slide")),dots=[].slice.call(box.querySelectorAll(".dot")),btn=box.querySelector(".hero-pause");
+var cur=0,timer=null,userPaused=window.matchMedia("(prefers-reduced-motion: reduce)").matches,held=false;
+function load(i){var f=slides[i];if(!f)return;var s=f.querySelector("source[data-srcset]"),im=f.querySelector("img[data-src]");if(s){s.srcset=s.dataset.srcset;s.removeAttribute("data-srcset")}if(im){im.src=im.dataset.src;im.removeAttribute("data-src")}}
+function show(i){i=(i+slides.length)%slides.length;load(i);load((i+1)%slides.length);slides[cur].classList.remove("is-on");slides[cur].setAttribute("aria-hidden","true");dots[cur].removeAttribute("aria-current");cur=i;slides[i].classList.add("is-on");slides[i].removeAttribute("aria-hidden");dots[i].setAttribute("aria-current","true")}
+function stop(){clearInterval(timer);timer=null}
+function run(){stop();if(!userPaused&&!held)timer=setInterval(function(){show(cur+1)},INTERVAL)}
+function label(){btn.setAttribute("aria-label",userPaused?"Play the scenes":"Pause the scenes");btn.firstChild.className=userPaused?"i-play":"i-pause"}
+btn.addEventListener("click",function(){userPaused=!userPaused;label();run()});
+dots.forEach(function(d,i){d.addEventListener("click",function(){show(i);run()})});
+hero.addEventListener("mouseenter",function(){held=true;stop()});hero.addEventListener("mouseleave",function(){held=false;run()});
+hero.addEventListener("focusin",function(){held=true;stop()});hero.addEventListener("focusout",function(e){if(!hero.contains(e.relatedTarget)){held=false;run()}});
+document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else run()});
+label();load(1);run()})();
+</script>
+<script>
+document.querySelectorAll("[data-share]").forEach(function(b){b.addEventListener("click",async function(){
+var text=b.getAttribute("data-share"),url="https://kindredstars.app/#sample",st=b.parentNode.querySelector(".share-status");
+try{if(navigator.share){await navigator.share({title:"Kindred Stars",text:text,url:url});return}}catch(e){if(e&&e.name==="AbortError")return}
+try{await navigator.clipboard.writeText(text+" "+url);st.textContent="Copied. Paste it anywhere to share."}catch(e){st.textContent=text+" "+url}
+})});
+</script>
 </body>
 </html>
