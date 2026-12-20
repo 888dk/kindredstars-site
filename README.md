@@ -1,22 +1,24 @@
-# Kindred Stars — Connection Hero Series v4
+# Kindred Stars — Celtic Twilight design kit v4
 
-Use with the approved Celtic Twilight brand guidelines. The art series is for five visual contexts plus an inclusive two-men alternative: love, friendship, family, work partnership and team chemistry. Each illustration is original cinematic anime with Celtic landscapes, understated interlace and muted twilight colors. The romantic pair is not the default representation of every relationship.
+This asset pack implements the approved Celtic Twilight visual direction, with original Celtic-inspired landscapes and mature cinematic anime characters. It is for Kindred Stars only. The approved board and the controlling v4 brand guide are in reference/.
 
-## Files
-- website/hero-{love,friendship,family,work,team,two-men}.jpg — 1920 × 1080, wide desktop landscape files with negative space on left for HTML headings and CTA.
-- mobile/home-{love,friendship,family,work,team,two-men}.jpg — 1080 × 1080, right-side crops of the same illustrations for compact app home hero and responsive uses.
+## Start here
+- **website/**: desktop hero, responsive WebP and mobile artwork; use live HTML headline and CTA over the dark/quiet area. Landscape art can be used for lower sections.
+- **brand/**: 1024 px app icon (opaque, no baked-in rounded corners), foreground and white Android layers, background layer, favicon, transparent 512 px logo and cream/dark wordmarks. The icon is a simplified production rendition of the board's two-stars-orbit emblem.
+- **app/**: splash, welcome artwork, starfield backdrop. Set the wordmark/tagline in the UI.
+- **tiles/**, **banners/**: five matching section families; add visible labels in the interface. The banners are darkened for readability.
+- **navigation/**: gold transparent PNG navigation and utility icons, plus active tab appearances for Home, Astrology, Zodiac, Cards and Match. Display at 24 px for navigation; preserve the clear space.
+- **marketing/**: feature graphic, social formats, separate Love and Work share backgrounds and store screenshot background. Overlays, actual names, scores, headlines and app screenshots are to be added by the developer or designer.
+- **zodiac/**: Western sign-symbol medallions and Chinese animal artwork. Sign symbols are not astronomical constellation maps. A real constellation chart must be generated using verified astronomical data.
+- **cardology/**: original suit symbols, card back, blank pip-face template and court artwork. Insert real rank and suit from the app; not tarot.
+- **ui/**: badges, person markers, elements, loading frames, score ring, chart and cycle layout templates. Templates are decorative layouts only; calculated values, labels, chart positions and compatibility data must come from the application's validated logic.
 
-No title, logo or UI text is baked into the images. Add text in the frontend. Keep the brand heading neutral where the context is not yet known: "Two people, one sky." or "Discover how you connect." Use the latter on team surfaces as well. Use "Explore your compatibility" or the appropriate action for the selected context. Treat the images as illustrative, not as proof of compatibility or actual app data.
+The asset_manifest.csv provides pixel dimensions, alpha information and an intended usage. Open preview.html after extracting the whole ZIP to browse individual images. Source artwork was generated with the approved reference, and exports were cropped/resized to the requested handoff sizes. The smaller illustration panels are upscaled from a consistent art sheet; they are suitable for screen UI but are not native-resolution print masters.
 
-## Suggested visual usage
-- Love: relationship compatibility or couple story.
-- Friendship: friendship or general onboarding; a warm connection without romantic assumptions.
-- Work: colleagues and professional partnership.
-- Family: kinship and family understanding.
-- Team: groups and team chemistry (bonus future visual).
+Use Cormorant Garamond for headings/wordmark and Manrope for UI. See brand/tokens.css. Keep accessibility, text contrast, alt text, platform mask testing, and safe areas in the implementation. This package contains visual assets, not a functioning application or completed store screenshots. The full cardology deck and data-driven astronomical charts should be rendered from the application's data and the provided templates.
 
-When the user has selected a context, show the matching image. Otherwise show friendship/work/family/love examples in a deliberately balanced static gallery or user-controlled carousel. Do not force an automatic carousel or make the product appear to be a dating service. Keep copy concise, and never obscure faces with the wordmark or a headline.
-
-The mobile assets are resized crops; check focal framing at small phone widths before shipping. Keep dark image space for an overlay, with an accessible scrim where necessary. Use responsive image sizes and explicit dimensions to minimize layout shift. Do not use these visuals for consequential work/hiring decisions.
-
-This series is included in the v4 complete design kit; it does not change Palmbond.
+## New in v4
+- hero-series/: six original hero scenes (Lovers, Friends, Family, Coworkers, the additional two-men hero and a team bonus). Wide website and square mobile exports. Neutral imagery before explicit relationship selection.
+- icons/: detailed section and relationship medallions, theme-aware practical functional icons, source SVGs, astrology symbols and card suits. The 12 Chinese animals live in zodiac/.
+- reference/: controlling v4 brand guidelines in PDF and Markdown; approved visual board.
+- The v4 package supersedes the prior image pack and separate hero series. Use the v4 guide in preference to older versioned instructions. Open preview.html to browse assets and consult asset_manifest.csv for exact raster sizes.
