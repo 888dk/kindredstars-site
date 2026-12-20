@@ -10,11 +10,11 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
-<!-- Kindred Stars site v7 -->
+<!-- Kindred Stars site v8 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Kindred Stars home"><img src="logo-mark.png" alt="" width="47" height="28">Kindred Stars</a>
@@ -245,8 +245,8 @@
 <p>Sister app: <a href="https://palmbond.app">Palmbond</a>, palm reading from your own photos.</p>
 </div></footer>
 <script>
-/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds. 4000 = 4 seconds. */
-(function(){var INTERVAL=4000;
+/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds (1500 = 1.5 seconds). */
+(function(){var INTERVAL=1500;
 var box=document.querySelector(".hero-slides");if(!box)return;var hero=box.closest(".hero");
 var slides=[].slice.call(box.querySelectorAll(".slide")),dots=[].slice.call(box.querySelectorAll(".dot")),btn=box.querySelector(".hero-pause");
 var cur=0,timer=null,userPaused=window.matchMedia("(prefers-reduced-motion: reduce)").matches,held=false;
@@ -260,7 +260,7 @@ dots.forEach(function(d,i){d.addEventListener("click",function(){show(i);run()})
 hero.addEventListener("mouseenter",function(){held=true;stop()});hero.addEventListener("mouseleave",function(){held=false;run()});
 hero.addEventListener("focusin",function(){held=true;stop()});hero.addEventListener("focusout",function(e){if(!hero.contains(e.relatedTarget)){held=false;run()}});
 document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else run()});
-label();load(1);run()})();
+label();slides.forEach(function(s,i){load(i)});run()})();
 </script>
 <script>
 document.querySelectorAll("[data-share]").forEach(function(b){b.addEventListener("click",async function(){
