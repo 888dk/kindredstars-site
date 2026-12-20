@@ -1,0 +1,16 @@
+:root {
+  --ks-forest-night: #162620;
+  --ks-deep-evergreen: #23382e;
+  --ks-star-atlas: #18283f;
+  --ks-slate-mist: #516a7c;
+  --ks-antique-gold: #c49b57;
+  --ks-starlight-gold: #e8c77a;
+  --ks-moonstone-ivory: #ebd6b3;
+  --ks-mist-ivory: #c5cdc2;
+  --ks-heather-plum: #503346;
+  --ks-heather-light: #d7b4d4;
+  --ks-dark-ink: #182820;
+  --ks-deep-bronze: #76552c;
+  --ks-font-heading: "Cormorant Garamond", Georgia, serif;
+  --ks-font-body: "Manrope", system-ui, sans-serif;
+}
