@@ -10,10 +10,10 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body class="page-light">
-<!-- Kindred Stars site v4 -->
+<!-- Kindred Stars site v5 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Kindred Stars home"><img src="logo-mark.png" alt="" width="47" height="28">Kindred Stars</a>
@@ -22,39 +22,45 @@
 <main id="main" class="wrap narrow legal">
 <h1>Privacy policy</h1>
 <p><strong>Effective date:</strong> December 19, 2026<br>
+<strong>Last updated:</strong> December 20, 2026 (optional accounts and sync)<br>
 <strong>Applies to:</strong> the Kindred Stars app for iPhone, iPad and Android, the Kindred Stars web app, and this website.</p>
 <p>Kindred Stars is made by Clayton Wilcox International LLC ("we", "us"). This policy explains what information Kindred Stars uses, why, who it goes to, and the choices you have.</p>
 
 <h2>The short version</h2>
 <ul>
-<li>Charts, scores and readings are calculated on your device.</li>
-<li>Names, birth dates, birth times and birth places are not uploaded, saved or shared by us.</li>
-<li>When you search for a birth place, only the text you type is sent to a place-search service to find the city.</li>
-<li>There is no account. We do not show ads, sell your data, or track you across other apps and websites.</li>
+<li>Charts, scores and readings are always calculated on your device and are never stored by us.</li>
+<li>You don't need an account. By default, the people and matches you save stay on your device, encrypted.</li>
+<li>If you create an account and choose to sync, your saved people and matches are stored with our database provider so you can use them on more than one device. You can switch back or delete them at any time.</li>
+<li>When you search for a birth place, only the text you type is sent to find the city.</li>
+<li>We do not show ads, sell your data, or track you across other apps and websites.</li>
 <li>Purchases are handled by Apple or Google. We never see your card details.</li>
 </ul>
 
 <h2>Information Kindred Stars uses</h2>
 <table>
 <tr><th>What</th><th>Why</th><th>Where it goes</th><th>How long</th></tr>
-<tr><td>Names (optional), birth dates, birth times and birth places for you and the people you compare</td><td>To calculate charts, zodiac animals, birth cards and compatibility</td><td>Nowhere. Calculated on your device.</td><td>Kept in memory only while the app is open</td></tr>
-<tr><td>Birth place search text, such as "Bangkok"</td><td>To find the city's coordinates and time zone, which chart maths needs</td><td>Open-Meteo's geocoding service</td><td>Under Open-Meteo's own policy</td></tr>
-<tr><td>A count of matches you've checked</td><td>To know when your free match has been used</td><td>Saved on your device only</td><td>Until you uninstall the app</td></tr>
-<tr><td>Match credits you've used</td><td>So paid match packs work correctly</td><td>Saved in your device's secure storage</td><td>Until you uninstall the app</td></tr>
-<tr><td>Purchase records</td><td>To unlock what you bought and restore it on a new device</td><td>Apple or Google, and our purchase service, RevenueCat</td><td>As long as needed to provide your purchases</td></tr>
+<tr><td>Names or nicknames (optional), birth dates, birth times (or "unknown") and birth places for you and the people you add</td><td>To calculate charts, zodiac animals, birth cards and compatibility</td><td>Calculated on your device. Saved people stay on your device, encrypted, unless you turn on sync.</td><td>Until you delete them</td></tr>
+<tr><td>Your saved people and matches, if you turn on sync</td><td>So you can see them on more than one device</td><td>Our database provider, Supabase, encrypted at rest and readable only by your account</td><td>Until you switch sync off, delete them or delete your account</td></tr>
+<tr><td>Account details, if you create an account: your email address, or the identifier Apple or Google gives us, and a securely hashed password if you use one</td><td>To sign you in</td><td>Supabase</td><td>Until you delete your account</td></tr>
+<tr><td>Birth place search text, such as "Bangkok"</td><td>To find the city's coordinates and time zone, which chart maths needs</td><td>Our server, which asks Open-Meteo's geocoding service</td><td>Not kept by us</td></tr>
+<tr><td>A count of matches checked and any match credits</td><td>To know when your free match has been used and so paid packs work correctly</td><td>Saved on your device, or with your account if you're signed in</td><td>Until you delete them or your account</td></tr>
+<tr><td>Purchase records</td><td>To unlock what you bought and restore it on a new device</td><td>Apple or Google, and our purchase service, RevenueCat, linked to a random account ID</td><td>As long as needed to provide your purchases</td></tr>
 </table>
 
+<h2>Accounts and sync</h2>
+<p>Accounts are optional. You can sign up with an email address and password, or with Apple or Google. If you sign in and choose "Sync with my account", your saved people and matches are stored with <a href="https://supabase.com/privacy">Supabase</a>, encrypted at rest and protected so that only your account can read them. You can switch back to device-only at any time, which deletes them from your account.</p>
+
 <h2>Other people's details</h2>
-<p>Kindred Stars lets you enter birth details for other people, such as a partner, friend or coworker. Those details stay on your device and are not uploaded or saved by us. Please only enter someone else's details if you're comfortable doing so, and don't use the app to pressure or embarrass anyone.</p>
+<p>Kindred Stars lets you add birth details for other people, such as a partner, friend, family member or coworker. Please add someone only with their permission, or if you're their parent or guardian; the app asks you to confirm this. Anyone whose details were added can ask the person who added them to delete them, or contact us. Don't use the app to pressure or embarrass anyone.</p>
 
 <h2>Place search</h2>
-<p>When you type a birth place, the app sends that text to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>'s geocoding service, which returns matching cities with their coordinates and time zones. Like any website, Open-Meteo receives your device's IP address with the request. No names, dates or times are sent. Kindred Stars never uses your device's location.</p>
+<p>When you type a birth place, the app sends that text to Kindred Stars' own server, which asks <a href="https://open-meteo.com/en/terms">Open-Meteo</a>'s geocoding service for matching cities with their coordinates and time zones. Open-Meteo never sees your IP address, and no names, dates or times are sent. To prevent abuse, our server limits how many searches can be made each minute. Kindred Stars never uses your device's location.</p>
 
 <h2>Sharing</h2>
 <p>Share cards show first names, scores, signs and animals only, never birth dates, times or places. They are shared only when you choose to share them, through your phone's own share sheet.</p>
 
 <h2>Purchases</h2>
-<p>In the iPhone, iPad and Android apps, purchases are made through the App Store or Google Play. We use RevenueCat to check what you have bought; it receives an anonymous app ID and your purchase records from Apple or Google, never your name, birth details or card details. You can read <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+<p>In the iPhone, iPad and Android apps, purchases are made through the App Store or Google Play. We use RevenueCat to check what you have bought; it receives a random account ID and your purchase records from Apple or Google, never your name, birth details or card details. You can read <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -66,19 +72,19 @@
 </ul>
 
 <h2>Who we share information with</h2>
-<p>Only the service providers named above, each for the purpose described: Open-Meteo (place search) and RevenueCat with Apple and Google (purchases). We may also share information if the law requires it, or as part of a sale or merger of the business, in which case this policy would continue to apply.</p>
+<p>Only the service providers named above, each for the purpose described: Supabase (accounts and synced data), Open-Meteo through our server (place search), and RevenueCat with Apple and Google (purchases). We may also share information if the law requires it, or as part of a sale or merger of the business, in which case this policy would continue to apply.</p>
 
 <h2>Deleting your data</h2>
-<p>Kindred Stars has no account and doesn't keep birth details, so there is very little to delete. Closing the app clears the people you entered. Uninstalling the app removes the match counter. On the web app, clearing your browser's site data does the same. Purchase records stay with Apple or Google so you can restore what you bought. See the <a href="support.html#delete">Support page</a> for details.</p>
+<p>In the app, open <strong>Account &amp; privacy</strong>. There you can download a copy of your data, delete everything saved, switch between device-only and sync, sign out everywhere, and delete your account. Deleting your account permanently removes your login and everything saved in it. Without an account, Delete everything saved or uninstalling the app removes what's on your device. Purchase records stay with Apple or Google so you can restore what you bought. See the <a href="support.html#delete">Support page</a> for step-by-step help.</p>
 
 <h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it, to delete it, or to object to how we use it. We don't hold birth details or accounts, but if you have any request, email <a href="mailto:claytonwilcox81@gmail.com">claytonwilcox81@gmail.com</a> and we will answer within the time the law requires. You may also complain to your local data protection authority.</p>
+<p>Depending on where you live (for example under GDPR or US state privacy laws), you may have the right to access, correct, delete or move your personal information, or to object to how we use it. Most of this you can do yourself in Account &amp; privacy. For anything else, email <a href="mailto:claytonwilcox81@gmail.com">claytonwilcox81@gmail.com</a> and we will answer within the time the law requires. You may also complain to your local data protection authority.</p>
 
 <h2>Security</h2>
-<p>Place searches and purchase checks are sent over encrypted connections. Purchase credits are kept in your device's secure storage.</p>
+<p>Everything sent between the app and our services goes over encrypted connections. Saved people on your device are encrypted with a key kept in your device's secure keychain. Synced data is encrypted at rest and protected so only your account can read it. Passwords are stored only as secure hashes.</p>
 
 <h2>Children</h2>
-<p>Kindred Stars is for a general audience and is not designed for or directed at children under 13, or under 16 in the European Union and United Kingdom. We do not knowingly collect information from children. If you believe a child has sent us information, email us and we will delete it.</p>
+<p>Kindred Stars is for people aged 13 and over, or 16 in the European Union and United Kingdom, and isn't designed for children. A parent or guardian may add a child's birth details for their own readings. We do not knowingly create accounts for children. If you believe a child has sent us information, email us and we will delete it.</p>
 
 <h2>This website</h2>
 <p>This website uses no cookies, analytics or advertising. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
